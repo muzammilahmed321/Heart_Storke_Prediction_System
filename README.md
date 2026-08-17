@@ -35,11 +35,11 @@ The final model is deployed inside a clean, interactive **Streamlit** web app wh
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="docs_images/ui_low_risk.png" width="100%"/>
+<img src="docs/sample_ui1.png" width="100%"/>
 <br><b>✅ Low Risk Prediction</b>
 </td>
 <td align="center" width="50%">
-<img src="docs_images/ui_high_risk.png" width="100%"/>
+<img src="docs/sample_ui2.png" width="100%"/>
 <br><b>⚠️ High Risk Prediction</b>
 </td>
 </tr>
@@ -86,21 +86,21 @@ A thorough EDA was performed to understand feature distributions and their relat
 
 <table>
 <tr>
-<td width="50%"><img src="docs_images/target_distribution.png" width="100%"/><br align="center"><sub>Target class distribution (<code>HeartDisease</code>)</sub></td>
-<td width="50%"><img src="docs_images/numeric_histograms.png" width="100%"/><br align="center"><sub>Distribution of numeric features (Age, RestingBP, Cholesterol, MaxHR)</sub></td>
+<td width="50%"><img src="docs/target_distribution.png" width="100%"/><br align="center"><sub>Target class distribution (<code>HeartDisease</code>)</sub></td>
+<td width="50%"><img src="docs/numeric_histograms.png" width="100%"/><br align="center"><sub>Distribution of numeric features (Age, RestingBP, Cholesterol, MaxHR)</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs_images/sex_vs_disease.png" width="100%"/><br align="center"><sub>Sex vs Heart Disease</sub></td>
-<td width="50%"><img src="docs_images/chestpain_vs_disease.png" width="100%"/><br align="center"><sub>Chest Pain Type vs Heart Disease</sub></td>
+<td width="50%"><img src="docs/sex_vs_disease.png" width="100%"/><br align="center"><sub>Sex vs Heart Disease</sub></td>
+<td width="50%"><img src="docs/chestpain_vs_disease.png" width="100%"/><br align="center"><sub>Chest Pain Type vs Heart Disease</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs_images/cholesterol_boxplot.png" width="100%"/><br align="center"><sub>Cholesterol distribution by disease status (Boxplot)</sub></td>
-<td width="50%"><img src="docs_images/cholesterol_violin.png" width="100%"/><br align="center"><sub>Cholesterol distribution by disease status (Violin plot)</sub></td>
+<td width="50%"><img src="docs/cholesterol_boxplot.png" width="100%"/><br align="center"><sub>Cholesterol distribution by disease status (Boxplot)</sub></td>
+<td width="50%"><img src="docs/cholesterol_violin.png" width="100%"/><br align="center"><sub>Cholesterol distribution by disease status (Violin plot)</sub></td>
 </tr>
 </table>
 
 <div align="center">
-<img src="docs_images/correlation_heatmap.png" width="70%"/>
+<img src="docs/correlation_heatmap.png" width="70%"/>
 <br><sub>Correlation heatmap of numerical features</sub>
 </div>
 
@@ -119,7 +119,7 @@ A thorough EDA was performed to understand feature distributions and their relat
 3. **Re-validation** — Feature distributions were re-plotted after cleaning to confirm the imputation produced sensible, smooth distributions.
 
 <div align="center">
-<img src="docs_images/after_cleaning_histograms.png" width="60%"/>
+<img src="docs/after_cleaning_histograms.png" width="60%"/>
 <br><sub>Feature distributions after cleaning invalid zero values</sub>
 </div>
 
@@ -194,10 +194,6 @@ The trained pipeline is wrapped in an intuitive **Streamlit** interface (`app.py
 
 ## 🏗️ Project Structure
 
-<div align="center">
-<img src="docs_images/project_structure.png" width="70%"/>
-</div>
-
 ```
 heart-stroke-prediction/
 │
@@ -206,8 +202,12 @@ heart-stroke-prediction/
 ├── KNN_Heart.pkl                       # Serialized best-performing model (KNN)
 ├── Scaler.pkl                          # Serialized StandardScaler
 ├── columns.pkl                         # Serialized expected column order
-├── docs/                               # Supporting documentation / assets
-├── docs_images/                        # README images (EDA plots + UI screenshots)
+├── .gitignore
+├── .gitattributes
+├── docs/                               # README images (EDA plots + UI screenshots)
+│   ├── sample_ui1.png                  # Low risk prediction screenshot
+│   ├── sample_ui2.png                  # High risk prediction screenshot
+│   └── ...                             # EDA plots (target distribution, heatmap, etc.)
 └── README.md                           # You are here
 ```
 
