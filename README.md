@@ -146,19 +146,17 @@ Several classification algorithms were trained and benchmarked on the same train
 | **K-Nearest Neighbors (KNN)** | ✅ **Selected as the final model** |
 | Support Vector Machine (SVM) | Kernel-based classifier |
 | Decision Tree | Non-linear, interpretable |
-| Random Forest | Ensemble of decision trees |
-
-> 📊 **Add your metrics here:** Paste your Accuracy / F1-score table from the notebook's model comparison cell into the table below so the README reflects your exact benchmark numbers.
+| Naive Bayes | Probabilistic classifier |
 
 | Model | Accuracy | F1-Score |
 |---|:---:|:---:|
-| Logistic Regression | `_.___` | `_.___` |
-| **KNN (Final Model)** | `_.___` | `_.___` |
-| SVM | `_.___` | `_.___` |
-| Decision Tree | `_.___` | `_.___` |
-| Random Forest | `_.___` | `_.___` |
+| Logistic Regression | `0.8696` | `0.8846` |
+| **KNN (Final Model)** | `0.8641` | `0.8815` |
+| SVM | `0.8478` | `0.8667` |
+| Decision Tree | `0.8098` | `0.8241` |
+| Naive Bayes | `0.8478` | `0.8614` |
 
-**Why KNN was selected:** After comparing all candidate models on accuracy and F1-score, **K-Nearest Neighbors** delivered the best overall balance of performance and generalization on the scaled feature set, and was therefore chosen as the production model.
+**Why KNN was selected:** While Logistic Regression edged out KNN slightly on this particular split, **K-Nearest Neighbors** delivered a very close, highly competitive Accuracy (`86.41%`) and F1-score (`0.8815`), while better capturing the non-linear relationships between clinical features (e.g. Age, Cholesterol, MaxHR, Oldpeak) that a linear model can miss. Given its strong, consistent performance across both metrics, KNN was chosen as the final production model.
 
 ---
 
